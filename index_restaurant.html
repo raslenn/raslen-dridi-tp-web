@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar El Medina – Restaurant Tunisien</title>
+  <link rel="stylesheet" href="style_restaurant.css">
+  <script src="script_restaurant.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo">Dar El Medina</a>
+      <button type="button" id="menu-toggle" class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Menu du restaurant">
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#carte">Carte des plats</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#reservation">Réservation</a></li>
+          <li><a href="index.html">← Retour TP</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero-content">
+        <p class="hero-tag">Cuisine tunisienne authentique • La Manouba</p>
+        <h1>Saveurs méditerranéennes préparées chaque jour</h1>
+        <p>
+          Découvrez nos recettes familiales revisitées avec des produits frais du marché,
+          dans une ambiance chaleureuse et conviviale.
+        </p>
+        <a href="#reservation" class="btn-cta">Réserver une table</a>
+      </div>
+    </section>
+
+    <section id="carte" class="section">
+      <div class="container">
+        <h2>La carte des plats</h2>
+        <p class="section-lead">Une sélection de nos spécialités servies midi et soir.</p>
+
+        <div class="dishes-grid">
+          <article class="dish-card">
+            <img src="https://zwitafoods.com/cdn/shop/articles/Brik_4_1584x.png?v=1679956471" alt="Brik à l'œuf croustillant au thon et persil" width="320" height="190">
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Brik à l'œuf</h3>
+                <span class="price">7,500 TND</span>
+              </div>
+              <p>Feuille de malsouka dorée, thon, câpres, persil frais et œuf coulant.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Salade_Mechouwya%2C_Tunisie%2C_juin_2021.jpg" alt="Salade méchouia grillée aux poivrons et tomates" width="320" height="190">
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Salade méchouia</h3>
+                <span class="price">9,000 TND</span>
+              </div>
+              <p>Légumes grillés au feu de bois, huile d'olive extra vierge, thon et olives.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <img src="https://www.scienceandcrumbs.com/wp-content/uploads/2021/09/tunisian-couscous-02.jpg" alt="Couscous royal tunisien aux légumes et agneau" width="320" height="190">
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Couscous royal</h3>
+                <span class="price">24,000 TND</span>
+              </div>
+              <p>Semoule roulée à la main, agneau fondant, pois chiches et légumes de saison.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <img src="https://www.diversivore.com/wp-content/uploads/2020/09/Tajine-Maadnous-mobile-banner.jpg" alt="Tajine tunisien au poulet, fromage et persil" width="320" height="190">
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Tajine malsouka</h3>
+                <span class="price">14,500 TND</span>
+              </div>
+              <p>Gratin doré au poulet mariné, fromage affiné, persil et épices douces.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <img src="https://carthagemagazine.com/wp-content/uploads/2023/12/Tunisian-Makrout.jpeg" alt="Makroudh doré aux dattes et miel" width="320" height="190">
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Makroudh aux dattes</h3>
+                <span class="price">6,500 TND</span>
+              </div>
+              <p>Pâtisserie traditionnelle à la semoule fine, pâte de dattes Deglet Nour et fleur d'oranger.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <img src="https://www.occasionallyeggs.com/wp-content/uploads/2023/05/Honey-mint-lemonade.jpg" alt="Citronnade fraîche maison à la menthe" width="320" height="190">
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Citronnade maison</h3>
+                <span class="price">5,000 TND</span>
+              </div>
+              <p>Citrons pressés du jour, feuilles de menthe fraîche et sirop léger.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="section section-warm">
+      <div class="container about-grid">
+        <div>
+          <h2>À propos de Dar El Medina</h2>
+          <p>
+            Fondé en 2018 à La Manouba, Dar El Medina célèbre le patrimoine culinaire
+            tunisien. Notre équipe sélectionne des huiles d'olive de première pression,
+            des épices moulues sur place et des produits locaux de saison.
+          </p>
+        </div>
+        <aside class="info-box">
+          <h3>Nos engagements</h3>
+          <ul>
+            <li>Produits frais livrés chaque matin</li>
+            <li>Options végétariennes disponibles</li>
+            <li>Accueil de groupes et repas familiaux</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="reservation" class="section">
+      <div class="container reservation-wrap">
+        <div>
+          <h2>Réserver une table</h2>
+          <p class="section-lead">
+            Remplissez le formulaire ci-contre pour réserver votre table.
+            Pour les groupes de plus de 12 personnes, contactez-nous par téléphone.
+          </p>
+        </div>
+
+        <form id="reservation-form" class="res-form" novalidate>
+          <div class="field">
+            <label for="res-name">Nom et prénom</label>
+            <input type="text" id="res-name" name="name" placeholder="Ex. Sarra Trabelsi" required>
+            <small class="err" id="err-res-name" aria-live="polite"></small>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" name="date" required>
+              <small class="err" id="err-res-date" aria-live="polite"></small>
+            </div>
+
+            <div class="field">
+              <label for="res-guests">Nombre de personnes</label>
+              <input type="number" id="res-guests" name="guests" min="1" max="20" value="2" required>
+              <small class="err" id="err-res-guests" aria-live="polite"></small>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-cta">Confirmer la réservation</button>
+          <p id="res-feedback" class="res-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Horaires d'ouverture</h3>
+        <p>Mardi – Dimanche : 11h30 – 23h00</p>
+        <p>Lundi : Fermé</p>
+      </div>
+      <div>
+        <h3>Coordonnées</h3>
+        <p>Avenue de la République, La Manouba 2010</p>
+        <p>Téléphone : +216 71 000 000 • contact@darelmedina.tn</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

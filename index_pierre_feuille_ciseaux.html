@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeu Pierre–Feuille–Ciseaux – TP Programmation Web</title>
+  <link rel="stylesheet" href="style_pierre_feuille_ciseaux.css">
+  <script src="script_pierre_feuille_ciseaux.js" defer></script>
+</head>
+<body>
+  <header class="game-header">
+    <div class="container">
+      <a class="back-link" href="index.html">← Retour à l'accueil</a>
+      <h1>Pierre – Feuille – Ciseaux</h1>
+      <p>Affrontez l'ordinateur — le premier à 5 points remporte la partie.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="scoreboard" aria-label="Tableau des scores">
+      <article class="score-card">
+        <h2>Joueur</h2>
+        <p id="player-score" class="score-value">0</p>
+      </article>
+      <article class="score-card">
+        <h2>Égalités</h2>
+        <p id="draw-score" class="score-value">0</p>
+      </article>
+      <article class="score-card">
+        <h2>Ordinateur</h2>
+        <p id="computer-score" class="score-value">0</p>
+      </article>
+    </section>
+
+    <section class="arena" aria-labelledby="arena-title">
+      <h2 id="arena-title">Faites votre choix</h2>
+      <div class="choices">
+        <button type="button" class="choice-btn" data-choice="pierre">
+          <span class="emoji" aria-hidden="true">🪨</span>
+          <span>Pierre</span>
+        </button>
+        <button type="button" class="choice-btn" data-choice="feuille">
+          <span class="emoji" aria-hidden="true">📄</span>
+          <span>Feuille</span>
+        </button>
+        <button type="button" class="choice-btn" data-choice="ciseaux">
+          <span class="emoji" aria-hidden="true">✂️</span>
+          <span>Ciseaux</span>
+        </button>
+      </div>
+
+      <div id="round-result" class="round-result" aria-live="polite">
+        <p id="choices-summary">Choisissez une option pour démarrer la manche.</p>
+        <p id="outcome-text" class="outcome-text"></p>
+      </div>
+
+      <button type="button" id="reset-btn" class="reset-btn">Rejouer / Réinitialiser</button>
+    </section>
+
+    <section class="history-section" aria-labelledby="history-title">
+      <h2 id="history-title">Historique des manches</h2>
+      <ul id="history-list" class="history-list"></ul>
+    </section>
+  </main>
+</body>
+</html>

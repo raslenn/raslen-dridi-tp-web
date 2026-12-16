@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application To-Do List – TP Programmation Web</title>
+  <link rel="stylesheet" href="style_todo_list.css">
+  <script src="script_todo_list.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <a class="back-link" href="index.html">← Retour à l'accueil</a>
+      <h1>Ma To-Do List</h1>
+      <p>Organisez vos tâches quotidiennes avec sauvegarde automatique locale.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="todo-panel" aria-labelledby="todo-heading">
+      <h2 id="todo-heading" class="visually-hidden">Gestionnaire de tâches</h2>
+
+      <form id="todo-form" class="todo-form" novalidate>
+        <label for="todo-input" class="visually-hidden">Nouvelle tâche</label>
+        <input type="text" id="todo-input" placeholder="Ajouter une nouvelle tâche..." autocomplete="off">
+        <button type="submit" class="btn-add">Ajouter</button>
+      </form>
+      <p id="todo-error" class="todo-error" role="alert" aria-live="polite"></p>
+
+      <div class="toolbar">
+        <p id="remaining-count" class="remaining-count">0 tâche restante</p>
+        <div class="filters" role="group" aria-label="Filtrer les tâches">
+          <button type="button" class="filter-btn active" data-filter="all">Toutes</button>
+          <button type="button" class="filter-btn" data-filter="active">Actives</button>
+          <button type="button" class="filter-btn" data-filter="completed">Terminées</button>
+        </div>
+      </div>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <div class="footer-actions">
+        <button type="button" id="clear-completed" class="btn-clear">Supprimer les tâches terminées</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités et de devises – TP Programmation Web</title>
+  <link rel="stylesheet" href="style_convertisseur.css">
+  <script src="script_convertisseur.js" defer></script>
+</head>
+<body>
+  <header class="conv-header">
+    <div class="container">
+      <a class="back-link" href="index.html">← Retour à l'accueil</a>
+      <h1>Convertisseur universel</h1>
+      <p>Longueur, masse, température et devises (TND, EUR, USD, GBP).</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="converter-card" aria-labelledby="conv-title">
+      <h2 id="conv-title">Effectuer une conversion</h2>
+
+      <form id="converter-form" class="converter-form" novalidate>
+        <div class="field">
+          <label for="category">Catégorie</label>
+          <select id="category" name="category">
+            <option value="length">Longueur (m, km, cm, mile)</option>
+            <option value="mass">Masse (g, kg, t, lb)</option>
+            <option value="temperature">Température (°C, °F, K)</option>
+            <option value="currency">Devises (TND, EUR, USD, GBP)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="amount">Valeur à convertir</label>
+          <input type="text" id="amount" name="amount" value="100" inputmode="decimal" placeholder="Ex. 125.5">
+          <small id="amount-error" class="error-msg" aria-live="polite"></small>
+        </div>
+
+        <div class="units-row">
+          <div class="field">
+            <label for="from-unit">Unité de départ</label>
+            <select id="from-unit" name="from-unit"></select>
+          </div>
+
+          <button type="button" id="swap-btn" class="swap-btn" aria-label="Inverser les deux unités">
+            ⇄
+          </button>
+
+          <div class="field">
+            <label for="to-unit">Unité d'arrivée</label>
+            <select id="to-unit" name="to-unit"></select>
+          </div>
+        </div>
+      </form>
+
+      <div class="result-box" aria-live="polite">
+        <p class="result-label">Résultat</p>
+        <p id="result-output" class="result-value">—</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

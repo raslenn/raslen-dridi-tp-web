@@ -1,0 +1,150 @@
+:root {
+  --bg: #f5f3ff;
+  --surface: #ffffff;
+  --text: #1e1b4b;
+  --muted: #64748b;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --border: #ddd6fe;
+  --error: #dc2626;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  width: min(680px, 92%);
+  margin-inline: auto;
+}
+
+.conv-header {
+  background: linear-gradient(135deg, #312e81, #4f46e5);
+  color: #ffffff;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  color: #e0e7ff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.conv-header h1 {
+  margin: 0.4rem 0 0.2rem;
+}
+
+.conv-header p {
+  margin: 0;
+  color: #e0e7ff;
+}
+
+.converter-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 10px 28px rgba(49, 46, 129, 0.08);
+}
+
+.converter-card h2 {
+  margin: 0 0 1.25rem;
+}
+
+.converter-form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.field label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.field input,
+.field select {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  background-color: #ffffff;
+}
+
+.units-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.75rem;
+  align-items: end;
+}
+
+.swap-btn {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 0.95rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.swap-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.error-msg {
+  color: var(--error);
+  min-height: 1.2em;
+  font-size: 0.85rem;
+}
+
+.result-box {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 12px;
+  background-color: #eef2ff;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.result-label {
+  margin: 0 0 0.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.result-value {
+  margin: 0;
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 800;
+  color: var(--primary);
+}
+
+@media (max-width: 560px) {
+  .units-row {
+    grid-template-columns: 1fr;
+  }
+
+  .swap-btn {
+    justify-self: center;
+    width: 100%;
+  }
+}
